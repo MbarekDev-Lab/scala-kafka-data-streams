@@ -15,3 +15,10 @@ libraryDependencies ++= Seq(
   "org.apache.kafka" % "kafka-streams" % "4.4.0",
   "org.apache.kafka" % "kafka-streams-test-utils" % "4.4.0" % Test
 )
+
+libraryDependencies ++= Seq(
+  "org.apache.kafka" % "kafka-clients" % "4.4.0",
+  "org.slf4j" % "slf4j-simple" % "2.0.17"
+)
+
+organization := "io.github.mbarekdevlab"
