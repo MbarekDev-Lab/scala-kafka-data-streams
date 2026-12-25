@@ -46,5 +46,3 @@ Voraussetzungen: JDK 17+, sbt, Docker
 - [ ] **Resilienz:** Cluster mit drei Brokern und Ausfalltests
 - [ ] **Betrieb:** Schema Registry, Consumer-Lag- und Durchsatz-Monitoring
 
-## Tests
-    sbt test
